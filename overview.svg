@@ -1,0 +1,130 @@
+<svg width="1280" height="196" viewBox="0 0 1280 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="ovBg" x1="0" y1="0" x2="1280" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050914" />
+      <stop offset="50%" stop-color="#0A1120" />
+      <stop offset="100%" stop-color="#0F1930" />
+    </linearGradient>
+
+    <radialGradient id="ovCyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 98) scale(360 150)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ovEmeraldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 98) scale(360 150)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="ovBorder" x1="0" y1="0" x2="1280" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes pulseBeacon {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+    @keyframes bridgeFlow {
+      0% { stroke-dashoffset: 180; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .beacon {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseBeacon 2s ease-in-out infinite;
+    }
+    .beacon-delay {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseBeacon 2s ease-in-out infinite 1s;
+    }
+    .center-pulse {
+      stroke-dasharray: 28 152;
+      animation: bridgeFlow 2.4s linear infinite;
+    }
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  
+  <rect x="1" y="1" width="1278" height="194" rx="16" fill="url(#ovBg)" stroke="url(#ovBorder)" stroke-width="1.5" />
+  <rect x="1" y="1" width="1278" height="194" rx="16" fill="url(#ovCyanGlow)" />
+  <rect x="1" y="1" width="1278" height="194" rx="16" fill="url(#ovEmeraldGlow)" />
+
+  
+  <g fill="none">
+    <path d="M -15 165 C 120 140, 220 35, 360 -10" stroke="#38BDF8" stroke-opacity="0.055" stroke-width="1.2" />
+    <path d="M 920 205 C 1040 155, 1165 135, 1295 65" stroke="#34D399" stroke-opacity="0.055" stroke-width="1.2" />
+  </g>
+
+  
+  <line x1="628" y1="98" x2="652" y2="98" stroke="#1E293B" stroke-width="2" />
+  <line class="center-pulse" x1="628" y1="98" x2="652" y2="98" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" />
+
+  
+  <rect x="36" y="22" width="592" height="152" rx="12" fill="#080D19" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
+  <path d="M 36 36 V 22 H 50" stroke="#38BDF8" stroke-width="1.8" fill="none" />
+
+  
+  <circle class="beacon" cx="58" cy="44" r="4" fill="#38BDF8" />
+  <text x="72" y="48" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#38BDF8">ARSITEKTUR WEB // EDGE &amp; FULL-STACK</text>
+
+  <rect x="524" y="33" width="86" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" />
+  <text x="567" y="47.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#38BDF8">EDGE READY</text>
+
+  
+  <text x="54" y="81" class="sans" font-size="21" font-weight="800" fill="#F8FAFC">Web Modern &amp; Responsif</text>
+  <text x="54" y="105" class="sans" font-size="13.5" fill="#94A3B8">Antarmuka cepat berbasis Next.js, React, TypeScript &amp; infrastruktur Cloudflare.</text>
+
+  
+  <g class="mono" font-size="10.5" font-weight="500">
+    <rect x="54" y="124" width="124" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="116" y="142" text-anchor="middle" fill="#CBD5E1">SSR &amp; SPA Cepat</text>
+
+    <rect x="186" y="124" width="142" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="257" y="142" text-anchor="middle" fill="#CBD5E1">Cloudflare DNS</text>
+
+    <rect x="336" y="124" width="126" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="399" y="142" text-anchor="middle" fill="#CBD5E1">UI/UX Presisi</text>
+
+    <rect x="470" y="124" width="140" height="28" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4" />
+    <circle class="beacon" cx="485" cy="138" r="3" fill="#34D399" />
+    <text x="546" y="142" text-anchor="middle" font-weight="600" fill="#34D399">99.98% UPTIME</text>
+  </g>
+
+  
+  <rect x="652" y="22" width="592" height="152" rx="12" fill="#080D19" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2" />
+  <path d="M 1230 22 H 1244 V 36" stroke="#34D399" stroke-width="1.8" fill="none" />
+
+  
+  <circle class="beacon-delay" cx="674" cy="44" r="4" fill="#34D399" />
+  <text x="688" y="48" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#34D399">APLIKASI MOBILE // NATIVE &amp; LOKAL</text>
+
+  <rect x="1132" y="33" width="94" height="22" rx="6" fill="#0F172A" stroke="#34D399" stroke-opacity="0.4" />
+  <text x="1179" y="47.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#34D399">ZERO LATENCY</text>
+
+  
+  <text x="670" y="81" class="sans" font-size="21" font-weight="800" fill="#F8FAFC">Android Ringan Offline-First</text>
+  <text x="670" y="105" class="sans" font-size="13.5" fill="#94A3B8">Aplikasi native Kotlin &amp; Jetpack Compose yang tetap berjalan lancar tanpa sinyal.</text>
+
+  
+  <g class="mono" font-size="10.5" font-weight="500">
+    <rect x="670" y="124" width="132" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="736" y="142" text-anchor="middle" fill="#CBD5E1">Kotlin &amp; Compose</text>
+
+    <rect x="810" y="124" width="136" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="878" y="142" text-anchor="middle" fill="#CBD5E1">Penyimpanan Lokal</text>
+
+    <rect x="954" y="124" width="114" height="28" rx="6" fill="#0F172A" stroke="#1E293B" />
+    <text x="1011" y="142" text-anchor="middle" fill="#CBD5E1">Hemat Memori</text>
+
+    <rect x="1076" y="124" width="150" height="28" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4" />
+    <circle class="beacon-delay" cx="1091" cy="138" r="3" fill="#38BDF8" />
+    <text x="1157" y="142" text-anchor="middle" font-weight="600" fill="#38BDF8">100% OFFLINE</text>
+  </g>
+</svg>
