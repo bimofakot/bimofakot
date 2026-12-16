@@ -1,30 +1,28 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Bimo Praharbiyanto Banner" />
+  <img src="./banner.svg" width="100%" alt="Massbim Dev Banner" />
 </div>
 
-## 🌐 Portal & Karya Live
+<br />
 
-Kumpulan aplikasi web produksi, katalog demo UMKM, dan layanan pembuatan web bisa dilihat langsung di **[massbim.my.id](https://massbim.my.id)**.
+> **Massbim Dev** — Full-Stack Web & Mobile Developer berbasis di Sukabumi, Jawa Barat. Fokus pada pengembangan web modern berbasis **Next.js, React, TypeScript & Cloudflare** serta aplikasi Android ringan **offline-first** menggunakan **Kotlin & Jetpack Compose**.
+>
+> <img src="https://cdn.simpleicons.org/googlechrome/38BDF8" width="14" height="14" /> **Web:** [massbim.my.id](https://massbim.my.id) &nbsp; <img src="https://cdn.simpleicons.org/gmail/38BDF8" width="14" height="14" /> **Email:** `bimo@massbim.my.id` &nbsp; <img src="https://cdn.simpleicons.org/instagram/38BDF8" width="14" height="14" /> **Instagram:** [@massbibim_](https://instagram.com/massbibim_)
 
-## 🚀 Project & Aplikasi
+<br />
 
-| Project | Fokus & Kegunaan | Tech Stack | Status |
-| :--- | :--- | :--- | :--- |
-| 📄 **mass-pdf** | Pembuka & pengelola dokumen PDF di Android | `Kotlin` `Jetpack Compose` `Android SDK` | 🚧 **In Development** |
-| 🛡️ **AdHunter** | Pemindai izin & pemantau aplikasi (*full offline*) | `Kotlin` `Jetpack Compose` `Android SDK` | 🚧 **In Development** |
-| 🧾 **Kasir** | Sistem kasir & pencatatan transaksi toko *(private repo)* | `React` `Vite` `Tailwind CSS` `Firebase Auth` `Firestore` | 🚧 **In Development** |
-| 🏸 **Booking GOR** | Sistem manajemen & jadwal lapangan GOR *(private repo)* | `React` `Vite` `Tailwind CSS` `TypeScript` `Firebase Auth` `Firestore` | 🚧 **In Development** |
-| 🎯 **Booking-Demo** | Demo sistem booking jadwal lapangan (*mock data*) | `TypeScript` `React` | 🧪 **Demo** |
-| 💰 **setoran** | Pencatat keuangan pribadi *real-time* & grafik | `TypeScript` `Firebase` | ✅ **Ready** |
-| 🎬 **streamstore** | Etalase produk digital statis tanpa *build step* | `HTML` `CSS` `JavaScript` | ✅ **Ready** |
+<div align="center">
+  <img src="./overview.svg" width="100%" alt="Pilar Arsitektur Web dan Android Massbim Dev" />
+</div>
 
-### 🔗 Akses Cepat
+### ⚡ Project & Ekosistem Digital
 
-- **Repo Publik:** [mass-pdf](https://github.com/bimofakot/mass-pdf) • [AdHunter](https://github.com/bimofakot/AdHunter) • [Booking-Demo](https://github.com/bimofakot/Booking-Demo) • [setoran](https://github.com/bimofakot/setoran) • [streamstore](https://github.com/bimofakot/streamstore)
-- **Web App Live:** [massbim.my.id](https://massbim.my.id) • [kasir.massbim.my.id](https://kasir.massbim.my.id) • [booking.massbim.my.id](https://booking.massbim.my.id)
+- **Android Offline-First:** ◈ [Mass PDF](https://github.com/bimofakot/mass-pdf) ◈ [Mass Print](https://github.com/bimofakot/mass-print) ◈ [Mass Void](https://github.com/bimofakot/mass-void) ◈ [AdHunter](https://github.com/bimofakot/AdHunter)
+- **Web Produksi:** ◈ [Kasir](https://kasir.massbim.my.id/) ◈ [Booking GOR](https://booking.massbim.my.id/) ◈ [Setoran](https://setoran.massbim.my.id/) ◈ [StreamStore](https://streamstore.massbim.my.id/) ◈ [Lens](https://lens.massbim.my.id/) ◈ [Lab](https://lab.massbim.my.id/)
+- **Ekosistem & Katalog:** ◈ [massbim.my.id](https://massbim.my.id/) ◈ [blog.massbim.my.id](https://blog.massbim.my.id/) ◈ [sayangrental.massbim.my.id](https://sayangrental.massbim.my.id/) ◈ [sayangkonveksi.massbim.my.id](https://sayangkonveksi.massbim.my.id/)
+- **Internal & Otomasi *(Privat)*:** ◈ **AegisOps SOC** (Audit Web & Keamanan) ◈ **QA Monitor** (Otomasi Playwright)
 
-> *Catatan: Project berstatus **🚧 In Development** masih terus dikembangkan fiturnya. Sebagian repo publik di atas berlisensi **MIT** — silakan di-fork, dikulik, atau dimodifikasi untuk belajar.*
+<br />
 
-## ✍️ Di Luar Jam Ngoding
-
-Kadang nulis catatan teknis, ngoprek sistem, dan cerita di balik layar bikin project di atas lewat **[blog](https://massbim.my.id)**.
+<div align="center">
+  <img src="./divider.svg" width="100%" alt="Proyek Unggulan Massbim Dev" />
+</div>
