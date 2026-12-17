@@ -59,6 +59,15 @@
 </div>
 </details>
 
+## 📡 Status Situs
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/status/status-dark.svg" />
+    <img src="https://raw.githubusercontent.com/bimofakot/bimofakot/status/status-light.svg" width="420" alt="Status situs Massbim" />
+  </picture>
+</div>
+
 ## 🐍 Aktivitas
 
 <div align="center">
