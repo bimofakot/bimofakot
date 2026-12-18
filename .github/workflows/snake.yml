@@ -15,7 +15,7 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=#09111e&color_dots=#e2e8f0,#a5d8e6,#5fb7d0,#0e7490,#0a566b
             dist/snake-dark.svg?color_snake=#f3f6fa&color_dots=#1b2635,#0b4a5c,#0e7490,#22a6c9,#67d8f0
-      - uses: crazy-max/ghaction-github-pages@v4
+      - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
