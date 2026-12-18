@@ -34,16 +34,16 @@
 <img src="./assets/card-booking-gor-desktop-light.svg" width="48%" alt="Booking GOR: Booking lapangan badminton" />
 </picture></a>
 <a href="https://lens.massbim.my.id/"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-lens-mobile-dark.svg" />
-<source media="(max-width: 600px)" srcset="./assets/card-lens-mobile-light.svg" />
-<source media="(prefers-color-scheme: dark)" srcset="./assets/card-lens-desktop-dark.svg" />
-<img src="./assets/card-lens-desktop-light.svg" width="48%" alt="Lens: Audit performa, SEO, dan keamanan web" />
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-lens-mobile-dark.svg" />
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-lens-mobile-light.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-lens-desktop-dark.svg" />
+<img src="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-lens-desktop-light.svg" width="48%" alt="Lens: Audit performa, SEO, dan keamanan web" />
 </picture></a>
 <a href="https://lab.massbim.my.id/"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-dev-lab-mobile-dark.svg" />
-<source media="(max-width: 600px)" srcset="./assets/card-dev-lab-mobile-light.svg" />
-<source media="(prefers-color-scheme: dark)" srcset="./assets/card-dev-lab-desktop-dark.svg" />
-<img src="./assets/card-dev-lab-desktop-light.svg" width="48%" alt="Dev Lab: Simulator interaktif REST API dan HTTP" />
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-dev-lab-mobile-dark.svg" />
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-dev-lab-mobile-light.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-dev-lab-desktop-dark.svg" />
+<img src="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-dev-lab-desktop-light.svg" width="48%" alt="Dev Lab: Simulator interaktif REST API dan HTTP" />
 </picture></a>
 <a href="https://setoran.massbim.my.id/"><picture>
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-setoran-mobile-dark.svg" />
@@ -52,10 +52,10 @@
 <img src="./assets/card-setoran-desktop-light.svg" width="48%" alt="Setoran: Catatan keuangan pribadi dengan grafik real-time" />
 </picture></a>
 <a href="https://streamstore.massbim.my.id/"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-streamstore-mobile-dark.svg" />
-<source media="(max-width: 600px)" srcset="./assets/card-streamstore-mobile-light.svg" />
-<source media="(prefers-color-scheme: dark)" srcset="./assets/card-streamstore-desktop-dark.svg" />
-<img src="./assets/card-streamstore-desktop-light.svg" width="48%" alt="StreamStore: Demo landing page akun Netflix Premium" />
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-streamstore-mobile-dark.svg" />
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-streamstore-mobile-light.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-streamstore-desktop-dark.svg" />
+<img src="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-streamstore-desktop-light.svg" width="48%" alt="StreamStore: Demo landing page akun Netflix Premium" />
 </picture></a>
 </p>
 
@@ -94,16 +94,16 @@
 
 <p align="center">
 <a href="https://sayangrental.massbim.my.id/"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-sayang-rental-mobile-dark.svg" />
-<source media="(max-width: 600px)" srcset="./assets/card-sayang-rental-mobile-light.svg" />
-<source media="(prefers-color-scheme: dark)" srcset="./assets/card-sayang-rental-desktop-dark.svg" />
-<img src="./assets/card-sayang-rental-desktop-light.svg" width="48%" alt="Sayang Rental: Demo rental mobil dengan estimasi sewa" />
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-rental-mobile-dark.svg" />
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-rental-mobile-light.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-rental-desktop-dark.svg" />
+<img src="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-rental-desktop-light.svg" width="48%" alt="Sayang Rental: Demo rental mobil dengan estimasi sewa" />
 </picture></a>
 <a href="https://sayangkonveksi.massbim.my.id/"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-sayang-konveksi-mobile-dark.svg" />
-<source media="(max-width: 600px)" srcset="./assets/card-sayang-konveksi-mobile-light.svg" />
-<source media="(prefers-color-scheme: dark)" srcset="./assets/card-sayang-konveksi-desktop-dark.svg" />
-<img src="./assets/card-sayang-konveksi-desktop-light.svg" width="48%" alt="Sayang Konveksi: Demo konveksi: katalog dan portofolio" />
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-konveksi-mobile-dark.svg" />
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-konveksi-mobile-light.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-konveksi-desktop-dark.svg" />
+<img src="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-sayang-konveksi-desktop-light.svg" width="48%" alt="Sayang Konveksi: Demo konveksi: katalog dan portofolio" />
 </picture></a>
 </p>
 
@@ -115,16 +115,16 @@
 
 <p align="center">
 <a href="https://massbim.my.id/"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-massbim-my-id-mobile-dark.svg" />
-<source media="(max-width: 600px)" srcset="./assets/card-massbim-my-id-mobile-light.svg" />
-<source media="(prefers-color-scheme: dark)" srcset="./assets/card-massbim-my-id-desktop-dark.svg" />
-<img src="./assets/card-massbim-my-id-desktop-light.svg" width="48%" alt="massbim.my.id: Portal utama, katalog, dan jasa Massbim Dev" />
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-massbim-my-id-mobile-dark.svg" />
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-massbim-my-id-mobile-light.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-massbim-my-id-desktop-dark.svg" />
+<img src="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-massbim-my-id-desktop-light.svg" width="48%" alt="massbim.my.id: Portal utama, katalog, dan jasa Massbim Dev" />
 </picture></a>
 <a href="https://blog.massbim.my.id/"><picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-blog-mobile-dark.svg" />
-<source media="(max-width: 600px)" srcset="./assets/card-blog-mobile-light.svg" />
-<source media="(prefers-color-scheme: dark)" srcset="./assets/card-blog-desktop-dark.svg" />
-<img src="./assets/card-blog-desktop-light.svg" width="48%" alt="Blog: blog.massbim.my.id" />
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-blog-mobile-dark.svg" />
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-blog-mobile-light.svg" />
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-blog-desktop-dark.svg" />
+<img src="https://raw.githubusercontent.com/bimofakot/bimofakot/shots/card-blog-desktop-light.svg" width="48%" alt="Blog: blog.massbim.my.id" />
 </picture></a>
 <picture>
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/card-aegisops-soc-mobile-dark.svg" />
