@@ -12,9 +12,17 @@ jobs:
         uses: dependabot/fetch-metadata@v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-      # Hanya patch dan minor. Update mayor harus disetujui manual.
-      - if: steps.meta.outputs.update-type != 'version-update:semver-major'
+      # Gabung otomatis hanya jika ada bukti jelas ini update kecil.
+      # Grup "major" dan update mayor tunggal tidak pernah digabung otomatis.
+      - if: >-
+          ${{ !contains(github.event.pull_request.title, 'the major group')
+          && (contains(github.event.pull_request.title, 'the minor-patch group')
+          || steps.meta.outputs.update-type == 'version-update:semver-minor'
+          || steps.meta.outputs.update-type == 'version-update:semver-patch') }}
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh pr merge --auto --squash "$PR_URL" || gh pr merge --squash "$PR_URL"
+        run: |
+          gh pr merge --auto --squash --subject "$PR_TITLE" --body "" "$PR_URL" \
+          || gh pr merge --squash --subject "$PR_TITLE" --body "" "$PR_URL"
