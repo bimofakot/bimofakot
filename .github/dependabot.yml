@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    cooldown:
+      default-days: 7
+    allow:
+      - dependency-name: "Platane/snk"
+      - dependency-name: "crazy-max/ghaction-github-pages"
+      - dependency-name: "actions/checkout"
+      - dependency-name: "actions/setup-node"
+      - dependency-name: "dependabot/fetch-metadata"
+    commit-message:
+      prefix: "chore"
