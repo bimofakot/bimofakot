@@ -7,7 +7,7 @@
 </picture>
 </div>
 
-> **Massbim Dev** — Full-Stack Web & Mobile Developer berbasis di Sukabumi, Jawa Barat. Fokus pada pengembangan web modern berbasis **Next.js, React, TypeScript & Cloudflare** serta aplikasi Android ringan **offline-first** menggunakan **Kotlin & Jetpack Compose**.
+> **Massbim Dev** — Full-Stack Web & Mobile Developer, Jawa Barat. Fokus pada pengembangan web modern berbasis **Next.js, React, TypeScript & Cloudflare** serta aplikasi Android ringan **offline-first** menggunakan **Kotlin & Jetpack Compose**.
 >
 > <img src="https://cdn.simpleicons.org/googlechrome/0284C7" width="14" height="14" /> **Web:** [massbim.my.id](https://massbim.my.id) &nbsp; <img src="https://cdn.simpleicons.org/gmail/0284C7" width="14" height="14" /> **Email:** `bimo@massbim.my.id` &nbsp; <img src="https://cdn.simpleicons.org/instagram/0284C7" width="14" height="14" /> **Instagram:** [@massbibim_](https://instagram.com/massbibim_)
 
@@ -140,19 +140,6 @@
 </picture>
 </p>
 
-</details>
-
-<details>
-<summary><b>🧩 Arsitektur Web & Android</b></summary>
-<br />
-<div align="center">
-<picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/overview-mobile-dark.svg" />
-    <source media="(max-width: 600px)" srcset="./assets/overview-mobile-light.svg" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-desktop-dark.svg" />
-    <img src="./assets/overview-desktop-light.svg" width="100%" alt="Pilar Arsitektur Web dan Android Massbim Dev" />
-  </picture>
-</div>
 </details>
 
 ## 📡 Status Situs
